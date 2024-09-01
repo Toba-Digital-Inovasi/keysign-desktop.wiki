@@ -12,9 +12,9 @@ tautan untuk mengunduh versi paling akhir pada link berikut:
 [keysign-desktop-linux-x64](https://github.com/Toba-Digital-Inovasi/keysign-desktop/releases/download/v1.0.0/keysign-desktop-linux-x64.zip)
 
 Berikut langkah-langkah instalasi:
-1. **Mengunduh zip file**: .
-2. **Ekstrak zip file**: .
-3. **Menjalankan aplikasi**: .
+1. **Mengunduh zip file**: melakukan pengunduhan menggunakan link yang tertera diatas.
+2. **Ekstraksi zip file**: melakukan ekstraksi file zip yang telah didownload pada folder yang dikehendaki.
+3. **Menjalankan aplikasi**: menjalankan aplikasi dengan menggunakan file *keysign-desktop*
 
 ### CLI Application
 Segera kami sediakan..
@@ -33,10 +33,10 @@ tautan untuk mengunduh versi paling akhir pada link berikut:
 [keysign-desktop-darwin-x64](https://github.com/Toba-Digital-Inovasi/keysign-desktop/releases/download/v1.0.0/keysign-desktop-darwin-x64.zip)
 
 Berikut langkah-langkah instalasi:
-1. **Mengunduh zip file**: .
-2. **Ekstrak zip file**: .
-2. **Memindahkan Content aplikasi ke Group Application**: .
-3. **Menjalankan aplikasi**: .
+1. **Mengunduh zip file**: melakukan pengunduhan menggunakan link yang tertera diatas.
+2. **Ekstraksi zip file**: melakukan ekstraksi file zip yang telah didownload pada folder yang dikehendaki.
+3. **Memindahkan ke Group Application**: memindahkan content aplikasi hasil ekstraksi kedalam group/folder aplikasi menggunakan explorer.
+4. **Menjalankan aplikasi**: menjalankan aplikasi *keysign-desktop* yang terdapat pada group aplikasi.
 
 ### Java Application
 Segera kami sediakan..
@@ -53,9 +53,10 @@ tautan untuk mengunduh versi paling akhir pada link berikut:
 [keysign-desktop-win32-x64](https://github.com/Toba-Digital-Inovasi/keysign-desktop/releases/download/v1.0.0/keysign-desktop-win32-x64.zip)
 
 Berikut langkah-langkah instalasi:
-1. **Mengunduh zip file**: .
-2. **Ekstrak zip file**: .
-3. **Menjalankan aplikasi**: .
+1. **Mengunduh zip file**: melakukan pengunduhan menggunakan link yang tertera diatas.
+2. **Ekstraksi zip file**: melakukan ekstraksi file zip yang telah didownload pada folder yang dikehendaki.
+3. **Menjalankan aplikasi**: menjalankan aplikasi dengan menggunakan file *keysign-desktop.exe*
+
 
 ### CLI Application
 Segera kami sediakan..
