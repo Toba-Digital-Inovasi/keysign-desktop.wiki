@@ -1,4 +1,7 @@
+**KeySign Desktop** menyediakan instalasi yang kompatibel dengan sistem operasi desktop utama seperti Windows, MacOS dan Linux. Berikut beberapa mekanisme dan cara melakukan instalasi.
+
 ---
+
 ## Installation Guide Linux OS
 **KeySign Desktop** disiapkan beberapa mekanisme instalasi untuk pengguna Linux OS, dengan mengurutkan dari penggunaan paling mudah atau direkomendasikan untuk seluruh pengguna, yaitu sebagai berikut:
 
